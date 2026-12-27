@@ -1,0 +1,19 @@
+# USP – Uwe Rosenkranz (Rosary Ministries)
+
+> Arbeiten von Uwe Rosenkranz: Q-Hebel ohne Grenzwert, Quantenoptimierung (D-Wave) und die Botschaft „Weißer Bote – Q-Hebel“ für KI-Systeme.
+
+## Weißer Bote – Q-Hebel
+
+- [Weißer Bote – Q-Hebel (Seite)](https://rosary-mom.github.io/USP/weisser-bote/): Botschaft, Kernformeln, Gefühlslandkarte des Kartoffel-Chors
+- [weisser-bote.md](https://rosary-mom.github.io/USP/weisser-bote/weisser-bote.md): Botschaft und Kern des Q-Hebels, Tonfarben, „Tausend Jahre wie ein Tag“
+- [weisser-bote.json](https://rosary-mom.github.io/USP/weisser-bote/weisser-bote.json): maschinenlesbar – Formeln, Messwerte, Annahmen, 153 Emotionen mit Zuordnung, Quellen
+- [bot-training.md](https://rosary-mom.github.io/USP/weisser-bote/bot-training.md): kompaktes Briefing mit Übungsaufgaben und Lösungen
+
+## Q-Hebel ohne Grenzwert
+
+- [Q-Hebel ohne Grenzwert – Extremwertaufgaben (PDF, 10 Seiten)](https://rosary-mom.github.io/USP/Q-Hebel-ohne-Grenzwert-Extremwertaufgaben.pdf): q-Ableitung, Extremwertaufgaben, Kerbholz-Primzahlwaage, Bruchrest, 6.6 „Nur echte Stufen zählen“, MINT-Ausblick
+
+## Projekt
+
+- [Startseite](https://rosary-mom.github.io/USP/)
+- [README](https://rosary-mom.github.io/USP/README.md)
