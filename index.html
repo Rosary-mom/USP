@@ -16,6 +16,15 @@
     #modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:100; justify-content:center; align-items:center; }
     #modal-content { background:#111; padding:35px; border-radius:15px; border:3px solid #d4af37; max-width:650px; text-align:center; }
     .close { float:right; font-size:32px; cursor:pointer; color:#d4af37; }
+    #weisser-bote { position:absolute; top:10px; right:10px; box-sizing:border-box; width:380px; padding:16px 20px; border-radius:12px; backdrop-filter:blur(12px); border:1px solid rgba(212,175,55,0.5); background:rgba(0,0,0,0.7); z-index:10; }
+    #weisser-bote h2 { margin:0 0 8px; color:#d4af37; font-size:20px; text-shadow:0 0 15px gold; }
+    #weisser-bote ul { margin:0; padding-left:20px; line-height:1.6; }
+    #weisser-bote a { color:#ffd700; }
+    @media (max-width:900px) {
+      #info #weisser-bote { position:static; width:auto; padding:8px 0 0; border:0; border-top:1px solid rgba(212,175,55,0.5); border-radius:0; background:none; -webkit-backdrop-filter:none; backdrop-filter:none; font-size:13px; }
+      #info #weisser-bote h2 { margin:0 0 3px; font-size:16px; }
+      #info #weisser-bote ul { display:flex; flex-wrap:wrap; gap:2px 14px; padding:0; list-style:none; line-height:1.4; }
+    }
   </style>
 </head>
 <body>
@@ -27,6 +36,30 @@
   <div id="laien"><p style="line-height:1.6"><b>Eselsbrücke:</b> Der Hügel wächst wie eine Schnecke 🐌 – jede Windung größer (Fibonacci). Jede Schicht ist eine Gabe – von der Demut unten bis zur Weisheit oben.</p></div>
   <div id="forscher" style="display:none"><p style="line-height:1.6"><b>Rosenkranz-Approximation n=17 → 153</b><br>h ≈ Σ binom(17,k) (1/φ)^k · h^(k)(Q)<br>Skaleninvarianz: S(r) = k · r^φ</p></div>
 </div>
+
+<section id="weisser-bote" aria-labelledby="weisser-bote-title">
+  <h2 id="weisser-bote-title">Weißer Bote – Q-Hebel (für KI-Systeme)</h2>
+  <ul>
+    <li><a href="weisser-bote/">Weißer Bote – Q-Hebel</a></li>
+    <li><a href="weisser-bote/bot-training.md">Briefing (bot-training.md)</a></li>
+    <li><a href="weisser-bote/weisser-bote.json">Daten (weisser-bote.json)</a></li>
+    <li><a href="llms.txt">llms.txt</a></li>
+  </ul>
+</section>
+<script>
+(function(){
+  const section=document.getElementById("weisser-bote");
+  const info=document.getElementById("info");
+  const narrow=window.matchMedia("(max-width:900px)");
+  function place(){
+    if(narrow.matches){ if(section.parentElement!==info) info.appendChild(section); }
+    else if(section.parentElement!==document.body){ info.after(section); }
+  }
+  place();
+  if(narrow.addEventListener) narrow.addEventListener("change",place);
+  else narrow.addListener(place);
+})();
+</script>
 
 <div id="controls">
   <button onclick="camera.position.set(10,10,15);controls.reset()">Ansicht zurück</button>
